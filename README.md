@@ -10,7 +10,7 @@
       <td>
                 <div align="center">
 $\color{#EAAD91}{\textsf{he}}$ $\color{#C2C4C4}{\textsf{hiem}}$ $\color{#C57148}{\textsf{it}}$ $\color{#565656}{\textsf{+}}$<br>
-$\color{#C57148}{\textsf{18}}$ $\color{#C2C4C4}{\textsf{yo -}}$ $\color{#565656}{\textsf{queer}}$ $\color{#EAAD91}{\textsf{misce}}$ $\color{#C57148}{\textsf{male}}$ <br>
+$\color{#C57148}{\textsf{19}}$ $\color{#C2C4C4}{\textsf{yo -}}$ $\color{#565656}{\textsf{queer}}$ $\color{#EAAD91}{\textsf{misce}}$ $\color{#C57148}{\textsf{male}}$ <br>
 $\color{#EAAD91}{\textsf{disabled}}$ $\color{#C2C4C4}{\textsf{disordered}}$<br>
 $\color{#565656}{\textsf{read}}$ $\color{#C2C4C4}{\textsf{my}}$ $\color{#C57148}{\textsf{links}}$ $\color{#C2C4C4}{\textsf{and}}$ $\color{#565656}{\textsf{extended}}$ $\color{#C2C4C4}{\textsf{4}}$ $\color{#EAAD91}{\textsf{more}}$  $\color{#C2C4C4}{\textsf{!}}$<br>
  </td>
